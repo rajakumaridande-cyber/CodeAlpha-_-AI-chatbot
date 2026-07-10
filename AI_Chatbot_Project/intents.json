@@ -1,0 +1,762 @@
+{
+  "intents": [
+
+    {
+      "tag": "greeting",
+
+      "patterns": [
+        "hello",
+        "hi",
+        "hey",
+        "good morning",
+        "good afternoon",
+        "good evening",
+        "hello assistant",
+        "hi chatbot",
+        "is anyone there",
+        "can you help me",
+        "need assistance",
+        "start chat",
+        "hlo"
+      ],
+
+      "responses": [
+        "Hello! Welcome to the Internship Support Assistant. How can I help you today?",
+        "Hi there! I can help you with internship details, projects, certificates and submissions.",
+        "Welcome! Feel free to ask your internship-related questions."
+      ]
+    },
+
+
+    {
+      "tag": "about_assistant",
+
+      "patterns": [
+        "who are you",
+        "what are you",
+        "tell me about yourself",
+        "what is this chatbot",
+        "your purpose",
+        "why are you created",
+        "what can you do",
+        "how can you help me",
+        "about this assistant",
+        "explain chatbot"
+      ],
+
+      "responses": [
+        "I am an AI-powered internship support chatbot designed to answer questions about internships, projects, submissions, and learning resources.",
+        "I help students by providing quick responses related to internship programs, project guidelines and technical queries."
+      ]
+    },
+
+
+    {
+      "tag": "internship_programs",
+
+      "patterns": [
+        "what kind of internship we can expect",
+"what type of internships are available",
+"which internship can i choose",
+"what internship fields are there",
+"different types of internships",
+"tell internship options",
+        "what internships are available",
+        "available internship domains",
+        "tell me internship programs",
+        "which internships can i join",
+        "list internship fields",
+        "internship categories",
+        "what domains are provided",
+        "available training programs",
+        "student internship options",
+        "technical internship domains",
+        "software internship fields",
+        "career programs available"
+      ],
+
+      "responses": [
+        "Internship programs are available in multiple technical domains such as Artificial Intelligence, Cloud Computing, Web Development, Python Programming, Data Science, Java Development, Cyber Security and UI/UX Design.",
+        "You can select an internship domain based on your skills and career interests."
+      ]
+    },
+
+
+    {
+      "tag": "artificial_intelligence",
+
+      "patterns": [
+        "artificial intelligence internship",
+        "ai internship details",
+        "machine learning internship",
+        "tell me about ai domain",
+        "ai projects",
+        "what is ai internship",
+        "artificial intelligence tasks",
+        "machine learning projects",
+        "ai learning topics",
+        "ai internship benefits",
+        "chatbot project details",
+        "ai skills required"
+      ],
+
+      "responses": [
+        "The Artificial Intelligence internship focuses on developing intelligent systems using concepts like machine learning, natural language processing, automation and AI applications.",
+        "AI internship projects may include chatbots, prediction systems, recommendation models and intelligent applications."
+      ]
+    },
+
+
+    {
+      "tag": "cloud_computing",
+
+      "patterns": [
+        "cloud computing internship",
+        "cloud internship details",
+        "what is cloud domain",
+        "cloud projects",
+        "cloud computing tasks",
+        "cloud based projects",
+        "cloud skills required",
+        "cloud technologies",
+        "learn cloud computing",
+        "cloud deployment",
+        "cloud database project",
+        "cloud application development"
+      ],
+
+      "responses": [
+        "The Cloud Computing internship focuses on creating scalable applications, working with cloud platforms, databases, deployment and storage solutions.",
+        "Cloud projects help students understand hosting, scalability, reliability and cloud-based software development."
+      ]
+    }
+    ,
+
+{
+  "tag": "python_programming",
+
+  "patterns": [
+    "python internship",
+    "python programming internship",
+    "learn python",
+    "python projects",
+    "python development tasks",
+    "python internship details",
+    "python programming domain",
+    "python skills required",
+    "python beginner projects",
+    "python coding tasks",
+    "python developer internship",
+    "python training program"
+  ],
+
+  "responses": [
+    "The Python Programming internship helps students improve coding skills by working on automation, applications, data handling and problem-solving projects.",
+    "Python projects improve programming knowledge, logical thinking and software development skills."
+  ]
+},
+
+
+{
+  "tag": "web_development",
+
+  "patterns": [
+    "web development internship",
+    "website development internship",
+    "frontend internship",
+    "backend internship",
+    "full stack development",
+    "web projects",
+    "html css javascript projects",
+    "website design tasks",
+    "web developer skills",
+    "create websites",
+    "frontend development tasks",
+    "web application internship"
+  ],
+
+  "responses": [
+    "The Web Development internship focuses on creating responsive websites and applications using technologies like HTML, CSS, JavaScript and backend frameworks.",
+    "Web development projects improve UI design, programming skills and real-world application development experience."
+  ]
+},
+
+
+{
+  "tag": "java_development",
+
+  "patterns": [
+    "java internship",
+    "java programming internship",
+    "java projects",
+    "java developer internship",
+    "learn java",
+    "java coding tasks",
+    "oops concepts",
+    "java application development",
+    "java skills required",
+    "java project ideas",
+    "java training",
+    "java software development"
+  ],
+
+  "responses": [
+    "The Java internship focuses on object-oriented programming, application development and solving real-world programming problems.",
+    "Students can improve Java concepts including classes, objects, inheritance, exception handling and project development."
+  ]
+},
+
+
+{
+  "tag": "data_science",
+
+  "patterns": [
+    "data science internship",
+    "data analytics internship",
+    "machine learning data projects",
+    "data science projects",
+    "learn data science",
+    "data analysis tasks",
+    "data visualization projects",
+    "data science skills",
+    "dataset projects",
+    "analytics internship",
+    "data processing",
+    "data science training"
+  ],
+
+  "responses": [
+    "The Data Science internship focuses on data analysis, visualization, machine learning basics and extracting insights from datasets.",
+    "Data Science projects help students learn data cleaning, processing, modeling and decision-making techniques."
+  ]
+},
+
+
+{
+  "tag": "cyber_security",
+
+  "patterns": [
+    "cyber security internship",
+    "security internship",
+    "ethical hacking internship",
+    "cyber projects",
+    "network security tasks",
+    "learn cybersecurity",
+    "security skills required",
+    "cyber security domain",
+    "information security projects",
+    "security testing",
+    "cyber training program",
+    "protect systems"
+  ],
+
+  "responses": [
+    "The Cyber Security internship focuses on understanding security concepts, vulnerabilities, protection techniques and safe computing practices.",
+    "Cyber Security projects help students learn about system protection, security analysis and threat prevention."
+  ]
+}
+,
+
+{
+  "tag": "registration",
+
+  "patterns": [
+    "how to register for internship",
+    "how can i apply",
+    "internship registration process",
+    "apply for internship",
+    "where to register",
+    "how to join internship",
+    "registration steps",
+    "internship enrollment",
+    "join training program",
+    "application process",
+    "how do i start internship",
+    "new internship registration"
+  ],
+
+  "responses": [
+    "You can register for an internship by completing the application process and selecting your preferred domain.",
+    "Choose your interested internship field, complete the registration steps and follow the given instructions to start your internship."
+  ]
+},
+
+
+{
+  "tag": "eligibility",
+
+  "patterns": [
+    "who can apply",
+    "internship eligibility",
+    "eligibility criteria",
+    "can students apply",
+    "which students are eligible",
+    "required qualification",
+    "can beginners join",
+    "is internship for freshers",
+    "student eligibility",
+    "skills required before joining",
+    "minimum requirements",
+    "can college students apply"
+  ],
+
+  "responses": [
+    "Students interested in improving technical skills and gaining project experience can apply for internships based on their chosen domain.",
+    "Beginners can participate and improve their knowledge through practical project-based learning."
+  ]
+},
+
+
+{
+  "tag": "internship_duration",
+
+  "patterns": [
+    "internship duration",
+    "how long is internship",
+    "internship time period",
+    "number of weeks",
+    "how many months internship",
+    "training duration",
+    "completion time",
+    "project completion period",
+    "deadline duration",
+    "internship length",
+    "how much time needed",
+    "duration details"
+  ],
+
+  "responses": [
+    "The internship duration depends on the selected program and provided guidelines.",
+    "Students should follow their internship schedule and complete assigned tasks within the given time period."
+  ]
+},
+
+
+{
+  "tag": "offer_letter",
+
+  "patterns": [
+    "offer letter",
+    "internship offer letter",
+    "when will i get offer letter",
+    "how to download offer letter",
+    "offer letter details",
+    "internship confirmation letter",
+    "joining letter",
+    "where is my offer letter",
+    "offer letter issue",
+    "receive offer letter",
+    "internship selection confirmation",
+    "offer letter process"
+  ],
+
+  "responses": [
+    "After successful registration or selection, eligible participants receive an internship offer letter according to the program process.",
+    "The offer letter contains internship details such as domain, duration and participation information."
+  ]
+},
+
+
+{
+  "tag": "certificate",
+
+  "patterns": [
+    "certificate",
+    "internship certificate",
+    "completion certificate",
+    "will i get certificate",
+    "certificate after completion",
+    "certificate eligibility",
+    "how to receive certificate",
+    "certificate process",
+    "download certificate",
+    "when certificate provided",
+    "project completion certificate",
+    "internship proof"
+  ],
+
+  "responses": [
+    "Participants who successfully complete assigned tasks and follow submission guidelines are eligible to receive an internship completion certificate.",
+    "Certificates recognize successful completion of internship activities and project work."
+  ]
+}
+,
+
+{
+  "tag": "github_submission",
+
+  "patterns": [
+    "how to submit github link",
+    "github submission process",
+    "where to upload project code",
+    "how to create github repository",
+    "submit project repository",
+    "github project upload",
+    "how to share github link",
+    "repository submission",
+    "upload source code",
+    "github task submission",
+    "project code submission",
+    "how to use github for internship"
+  ],
+
+  "responses": [
+    "Create a GitHub repository, upload your complete project files, and submit the repository link according to the internship guidelines.",
+    "Make sure your GitHub repository contains source code, documentation, and required project files before submission."
+  ]
+},
+
+
+{
+  "tag": "project_submission",
+
+  "patterns": [
+    "how to submit project",
+    "project submission process",
+    "where should i submit task",
+    "how to upload completed task",
+    "submit internship project",
+    "project submission guidelines",
+    "task completion process",
+    "final project upload",
+    "how many projects to submit",
+    "where to send project files",
+    "submit completed work",
+    "internship task submission"
+  ],
+
+  "responses": [
+    "Complete your assigned internship tasks, organize your project files, upload them as instructed, and submit before the deadline.",
+    "A good project submission should include source code, documentation, screenshots, and setup instructions."
+  ]
+},
+
+
+{
+  "tag": "deadlines",
+
+  "patterns": [
+    "what is project deadline",
+    "submission deadline",
+    "last date for project submission",
+    "when should i submit project",
+    "deadline details",
+    "internship last date",
+    "can i submit late",
+    "project time limit",
+    "task completion date",
+    "remaining time for internship",
+    "deadline extension",
+    "submission date"
+  ],
+
+  "responses": [
+    "Project deadlines depend on the internship schedule. Please follow the provided timeline and complete tasks before the due date.",
+    "Completing and submitting projects on time helps ensure successful internship completion."
+  ]
+},
+
+
+{
+  "tag": "login_issue",
+
+  "patterns": [
+    "login problem",
+    "cannot login",
+    "account not opening",
+    "forgot password",
+    "password issue",
+    "login error",
+    "unable to access account",
+    "account problem",
+    "dashboard not opening",
+    "profile login issue",
+    "authentication problem",
+    "reset password"
+  ],
+
+  "responses": [
+    "If you face login issues, check your credentials, reset your password if available, and contact support if the problem continues.",
+    "Ensure your internet connection is stable and your login details are correct."
+  ]
+},
+
+
+{
+  "tag": "technical_support",
+
+  "patterns": [
+    "i need technical help",
+    "project error",
+    "code not working",
+    "deployment problem",
+    "website not running",
+    "application error",
+    "installation issue",
+    "library error",
+    "program not executing",
+    "debug my project",
+    "technical issue",
+    "need developer support"
+  ],
+
+  "responses": [
+    "For technical issues, carefully check the error message, verify your code and dependencies, and debug step by step.",
+    "Review your installation, project files, and configuration settings to solve most technical problems."
+  ]
+}
+,
+
+{
+  "tag": "contact_support",
+
+  "patterns": [
+    "contact support",
+    "how can i contact",
+    "need help from team",
+    "customer support",
+    "support contact details",
+    "where can i ask questions",
+    "help center",
+    "talk with support team",
+    "contact information",
+    "need assistance",
+    "support service",
+    "how to reach team"
+  ],
+
+  "responses": [
+    "For additional assistance, you can contact the official support team through the provided communication channels.",
+    "The support team can help with internship, project submission, certificate, and technical-related queries."
+  ]
+},
+
+
+{
+  "tag": "skills_development",
+
+  "patterns": [
+    "what skills will i learn",
+    "skills gained from internship",
+    "benefits for my skills",
+    "technical skills improvement",
+    "what can i learn",
+    "programming skills",
+    "improve coding knowledge",
+    "professional skill development",
+    "learn new technologies",
+    "practical experience",
+    "industry skills",
+    "career growth skills"
+  ],
+
+  "responses": [
+    "Internships help improve technical skills, problem-solving ability, project development experience and professional knowledge.",
+    "Working on real projects improves coding ability, logical thinking, debugging skills and confidence."
+  ]
+},
+
+
+{
+  "tag": "resume_guidance",
+
+  "patterns": [
+    "how to add internship in resume",
+    "resume help",
+    "create resume",
+    "resume guidance",
+    "how to mention projects",
+    "add internship experience",
+    "resume building tips",
+    "improve my resume",
+    "cv preparation",
+    "professional resume",
+    "resume for freshers",
+    "career profile help"
+  ],
+
+  "responses": [
+    "Add your internship experience by mentioning your role, technologies used, project details and achievements.",
+    "A good resume should highlight your skills, projects, education and practical experience clearly."
+  ]
+},
+
+
+{
+  "tag": "interview_preparation",
+
+  "patterns": [
+    "interview preparation",
+    "prepare for interview",
+    "technical interview help",
+    "common interview questions",
+    "coding interview",
+    "how to clear interview",
+    "placement preparation",
+    "job interview tips",
+    "interview guidance",
+    "software interview preparation",
+    "hr interview tips",
+    "developer interview"
+  ],
+
+  "responses": [
+    "Prepare for interviews by strengthening fundamentals, practicing coding problems, understanding your projects and improving communication skills.",
+    "Focus on programming concepts, problem solving, project explanation and confidence building for interviews."
+  ]
+},
+
+
+{
+  "tag": "internship_benefits",
+
+  "patterns": [
+    "benefits of internship",
+    "why internship is important",
+    "advantages of internship",
+    "how internship helps career",
+    "internship importance",
+    "why should i do internship",
+    "career benefits",
+    "real world experience",
+    "industry exposure",
+    "professional experience",
+    "student benefits",
+    "learning benefits"
+  ],
+
+  "responses": [
+    "Internships provide practical experience, improve technical skills and help students understand real-world software development.",
+    "Internship projects help build a stronger portfolio and improve career opportunities."
+  ]
+}
+,
+
+{
+  "tag": "bot_capabilities",
+
+  "patterns": [
+    "what can you do",
+    "your features",
+    "how can you help",
+    "what questions can i ask",
+    "chatbot functions",
+    "your abilities",
+    "what information you provide",
+    "help options",
+    "assistant features",
+    "what topics do you support",
+    "show your services",
+    "chatbot help"
+  ],
+
+  "responses": [
+    "I can help with internship details, domains, project submissions, certificates, GitHub guidance, technical issues, and career-related questions.",
+    "You can ask me about internships, programming domains, project guidance, submissions, and skill development."
+  ]
+},
+
+
+{
+  "tag": "feedback",
+
+  "patterns": [
+    "give feedback",
+    "how can i give feedback",
+    "rate experience",
+    "feedback form",
+    "share my opinion",
+    "provide review",
+    "improve chatbot",
+    "suggest improvements",
+    "send feedback",
+    "user feedback",
+    "review chatbot",
+    "experience feedback"
+  ],
+
+  "responses": [
+    "Your feedback helps improve the system. You can share suggestions to make the chatbot experience better.",
+    "Thank you for helping improve the assistant through your feedback."
+  ]
+},
+
+
+{
+  "tag": "thanks",
+
+  "patterns": [
+    "thank you",
+    "thanks",
+    "thank you so much",
+    "thanks for helping",
+    "that helped",
+    "great help",
+    "nice response",
+    "appreciate your help",
+    "good answer",
+    "helpful information",
+    "thanks assistant",
+    "perfect"
+  ],
+
+  "responses": [
+    "You're welcome! I'm happy to help you.",
+    "Glad I could assist. Keep learning and building amazing projects.",
+    "You're welcome! Feel free to ask if you need more help."
+  ]
+},
+
+
+{
+  "tag": "goodbye",
+
+  "patterns": [
+    "bye",
+    "goodbye",
+    "see you",
+    "talk later",
+    "exit",
+    "close chat",
+    "end conversation",
+    "bye assistant",
+    "see you later",
+    "have a nice day",
+    "finish chat",
+    "stop"
+  ],
+
+  "responses": [
+    "Goodbye! Keep learning and improving your skills.",
+    "See you soon! Best wishes for your projects and career.",
+    "Have a great day. Happy learning!"
+  ]
+},
+
+
+{
+  "tag": "unknown_help",
+
+  "patterns": [
+    "i don't know what to ask",
+    "help me",
+    "guide me",
+    "show options",
+    "i need guidance",
+    "confused",
+    "suggest something",
+    "what should i do",
+    "need information",
+    "explain options",
+    "give suggestions",
+    "support me"
+  ],
+
+  "responses": [
+    "You can ask me about internship domains, projects, certificates, submissions, GitHub, technical problems, or career guidance.",
+    "I am here to guide you. Try asking about available internships, project submission, or skills improvement."
+  ]
+}
+
+  ]
+}

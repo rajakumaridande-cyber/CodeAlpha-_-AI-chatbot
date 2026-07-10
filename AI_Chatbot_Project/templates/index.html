@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CodeAlpha AI Assistant</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="sidebar">
+
+<h2>🤖 CodeAlpha AI</h2>
+
+<p>
+Internship Support Assistant
+</p>
+
+<hr>
+
+<button onclick="clearChat()">
+🗑 New Chat
+</button>
+
+<a href="/history">
+
+<button>
+
+📜 Chat History
+
+</button>
+
+</a>
+
+</div>
+
+<div class="main">
+
+<div class="header">
+
+<div>
+
+<h1>AI Customer Support</h1>
+
+<p>
+Powered by Artificial Intelligence
+</p>
+
+</div>
+
+<div class="status">
+
+🟢 Online
+
+</div>
+
+</div>
+
+<div id="chat">
+
+<div class="bot">
+
+<div class="avatar">
+
+🤖
+
+</div>
+
+<div class="message">
+
+Hello 👋
+
+I am your CodeAlpha AI Assistant.
+
+Ask me anything about internships,
+projects, certificates or services.
+
+<span class="time">
+
+Just Now
+
+</span>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="input-area">
+
+<input
+
+type="text"
+
+id="message"
+
+placeholder="Type your question..."
+
+autocomplete="off"
+
+>
+
+<button onclick="sendMessage()">
+
+Send
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="{{ url_for('static', filename='chatbot.js') }}"></script>
+
+</body>
+
+</html>
